@@ -1,0 +1,164 @@
+========================================
+  KAHITNA "CANTIK" - DOWNLOAD GUIDE
+========================================
+
+Lagu yang dipilih: Cantik - Kahitna
+Perfect untuk: Elegant 40th Birthday Celebration
+
+========================================
+CARA DOWNLOAD (PILIH SALAH SATU):
+========================================
+
+OPTION 1: BELI LEGAL (RECOMMENDED) ✅
+------------------------------------
+1. Spotify:
+   - Buka: https://open.spotify.com
+   - Cari: "Kahitna Cantik"
+   - Download offline (jika Premium)
+   - Export ke MP3 (butuh converter)
+
+2. iTunes/Apple Music:
+   - https://music.apple.com
+   - Cari: Kahitna - Cantik
+   - Purchase & Download
+
+3. Joox (Indonesia):
+   - https://www.joox.com
+   - Cari: Kahitna Cantik
+   - Download (jika VIP member)
+
+4. YouTube Music:
+   - https://music.youtube.com
+   - Cari: Kahitna Cantik Official
+   - Download offline
+
+
+OPTION 2: YOUTUBE TO MP3 (PERSONAL USE) ⚠️
+-------------------------------------------
+Catatan: Hanya untuk acara pribadi/non-komersial
+
+1. Buka YouTube:
+   https://www.youtube.com/results?search_query=kahitna+cantik+official
+
+2. Pilih video official Kahitna
+
+3. Copy URL video
+
+4. Buka salah satu converter:
+   - https://ytmp3.cc
+   - https://y2mate.com
+   - https://320ytmp3.com
+   - https://yt5s.com
+
+5. Paste URL → Pilih MP3 → Download
+
+6. Rename file jadi: "background.mp3"
+
+7. Pindahkan ke folder ini:
+   c:\Users\ADI SYAHADI\Downloads\undangan digital\undanganV2\music\
+
+
+OPTION 3: GUNAKAN LINK YOUTUBE LANGSUNG
+-----------------------------------------
+Jika tidak mau download, bisa embed YouTube player
+(butuh koneksi internet untuk play)
+
+Link Kahitna Cantik:
+https://www.youtube.com/watch?v=[VIDEO_ID]
+
+
+========================================
+SETELAH DOWNLOAD:
+========================================
+
+1. File harus bernama: "background.mp3"
+2. Letakkan di folder: /music/
+3. File size ideal: 3-5 MB
+4. Format: MP3 (128kbps atau 320kbps)
+
+5. Optional - Buat backup OGG:
+   - Upload MP3 ke: https://cloudconvert.com/mp3-to-ogg
+   - Download hasil
+   - Rename jadi: "background.ogg"
+   - Taruh di folder yang sama
+
+
+========================================
+TESTING:
+========================================
+
+1. Refresh halaman undangan (Ctrl + F5)
+2. Klik tombol music (kanan bawah, warna gold)
+3. Lagu Kahitna "Cantik" harus play
+4. Klik lagi untuk pause
+
+
+========================================
+TROUBLESHOOTING:
+========================================
+
+❌ Music tidak play?
+   - Cek file ada di /music/background.mp3
+   - Cek nama file PERSIS: "background.mp3"
+   - Cek format file (harus MP3)
+   - Coba hard refresh: Ctrl + Shift + R
+
+❌ Volume terlalu keras?
+   - Use online volume adjuster:
+     https://www.mp3louder.com
+   - Set volume: -3dB atau -6dB
+   - Re-download
+
+❌ File size terlalu besar?
+   - Compress di: https://www.mp3smaller.com
+   - Target: 3-4 MB
+
+
+========================================
+COPYRIGHT NOTICE:
+========================================
+
+"Cantik" adalah lagu milik:
+- Artist: Kahitna
+- Label: Musica Studio's
+- Copyright: © Kahitna
+
+Penggunaan untuk undangan pribadi (non-komersial)
+umumnya diperbolehkan. Jangan redistribute atau
+gunakan untuk tujuan komersial tanpa izin.
+
+Support Kahitna dengan membeli lagu secara legal! 🎵
+
+
+========================================
+NEED HELP?
+========================================
+
+Jika masih bingung:
+1. Lihat video tutorial YouTube: "cara download mp3 dari youtube"
+2. Tanya teman yang tech-savvy
+3. Check console browser (F12) untuk error messages
+
+
+========================================
+ALTERNATIVE SONGS (Jika Kahitna tidak tersedia):
+========================================
+
+Lagu Indonesia lain yang cocok untuk elegant event:
+- Kahitna - Cerita Cinta
+- Andmesh - Cinta Luar Biasa
+- Afgan - Sadis
+- Glenn Fredly - Januari
+- Raisa - Serba Salah
+
+Instrumental/Jazz Indonesia:
+- Tompi - Sedari Dulu (Instrumental)
+- Indra Lesmana - Indonesian Jazz
+- Balawan - Balinese Jazz
+
+
+========================================
+
+🎵 Selamat merayakan 40th Birthday Sitta! 🎉
+
+========================================

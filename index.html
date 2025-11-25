@@ -2,12 +2,137 @@
 <html lang="id">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sitta Morphosis - Blossoming into 40th</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="You are invited to celebrate Sitta Morphoses - Blossoming into 40th Birthday Celebration on December 17, 2025 at Hotel Indonesia Kempinski Jakarta.">
+    <meta name="keywords" content="birthday invitation, sitta morphoses, 40th birthday, hotel indonesia kempinski, luxury celebration">
+    <meta name="author" content="Sitta Kusuma">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://settamorphoses.com/">
+    <meta property="og:title" content="Sitta Morphoses - Blossoming into 40th">
+    <meta property="og:description" content="Join us for an elegant celebration on December 17, 2025 at Bali Room, Hotel Indonesia Kempinski Jakarta. Special Performance by Kahitna.">
+    <meta property="og:image" content="images/foto2.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://settamorphoses.com/">
+    <meta name="twitter:title" content="Sitta Morphoses - Blossoming into 40th">
+    <meta name="twitter:description" content="Elegant 40th birthday celebration with special performance by Kahitna">
+    <meta name="twitter:image" content="images/foto2.jpg">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎉</text></svg>">
+    
+    <title>Sitta Morphoses - Blossoming into 40th</title>
+    
+    <!-- Preload Critical Assets -->
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" as="style">
+    <link rel="preload" href="images/6105023392969853846.jpg" as="image">
+    <link rel="preload" href="style.css" as="style">
+    
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="style.css">
+    
+    <!-- Structured Data (Schema.org) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Event",
+      "name": "Sitta Morphoses - Blossoming into 40th",
+      "description": "Elegant 40th birthday celebration",
+      "startDate": "2025-12-17T18:30:00+07:00",
+      "endDate": "2025-12-17T21:30:00+07:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "location": {
+        "@type": "Place",
+        "name": "Bali Room, Hotel Indonesia Kempinski Jakarta",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Jl. M.H. Thamrin No.1, Menteng",
+          "addressLocality": "Jakarta Pusat",
+          "addressRegion": "DKI Jakarta",
+          "postalCode": "10310",
+          "addressCountry": "ID"
+        }
+      },
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Kahitna"
+      },
+      "organizer": {
+        "@type": "Person",
+        "name": "Sitta Kusuma"
+      }
+    }
+    </script>
 </head>
 <body>
+    <!-- Skip to Content Link for Accessibility -->
+    <a href="#mainContent" class="skip-link">Skip to main content</a>
+    
+    <!-- Luxury Intimate Preloader -->
+    <div id="luxuryPreloader" class="luxury-preloader">
+        <div class="preloader-overlay"></div>
+        <div class="preloader-content">
+            <div class="preloader-logo">
+                <div class="logo-initial">S</div>
+                <div class="logo-shine"></div>
+            </div>
+            
+            <div class="preloader-divider">
+                <span class="divider-dot"></span>
+                <span class="divider-line"></span>
+                <span class="divider-dot"></span>
+            </div>
+            
+            <h1 class="preloader-title">Sitta Morphoses</h1>
+            <p class="preloader-subtitle">Blossoming into 40th</p>
+            
+            <div class="loading-animation">
+                <div class="loading-dots">
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+                <p class="loading-text">Preparing your invitation</p>
+            </div>
+            
+            <div class="preloader-progress">
+                <div class="progress-bar"></div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Luxury Scroll Progress Indicator -->
+    <div class="scroll-progress" id="scrollProgress" role="progressbar" aria-label="Page scroll progress"></div>
+    
+    <!-- Background Music Player -->
+    <div class="music-player" id="musicPlayer" aria-label="Background music player">
+        <button class="music-toggle" id="musicToggle" aria-label="Toggle background music">
+            <svg class="music-icon play-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polygon points="5 3 19 12 5 21 5 3"></polygon>
+            </svg>
+            <svg class="music-icon pause-icon hidden" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="6" y="4" width="4" height="16"></rect>
+                <rect x="14" y="4" width="4" height="16"></rect>
+            </svg>
+        </button>
+        <audio id="bgMusic" loop>
+            <source src="music/background.mp3" type="audio/mpeg">
+            <source src="music/background.ogg" type="audio/ogg">
+            Your browser does not support the audio element.
+        </audio>
+    </div>
+    
     <!-- Mobile Wrapper untuk Center di Desktop -->
     <div class="mobile-wrapper">
         <!-- Cover Page -->
@@ -17,21 +142,21 @@
             <p class="invited-text">YOU ARE INVITED TO</p>
             
             <div class="event-info">
-                <h1 class="event-name">Sitta Morphosis</h1>
+                <h1 class="event-name">Sitta Morphoses</h1>
                 <p class="event-subtitle">Blossoming into 40th</p>
             </div>
             
             <div class="guest-info">
-                <p class="dear-text">Dear Sir/Madam,</p>
+                <p class="dear-text">With love, we invite</p>
                 <h2 class="guest-name" id="guestName">Mr. Prabowo</h2>
             </div>
             
-            <button class="open-btn" id="openInvitationBtn">Open Invitation</button>
+            <button class="open-btn" id="openInvitationBtn" aria-label="Open invitation to view event details">Open Invitation</button>
         </div>
     </section>
 
     <!-- Main Invitation Page (akan muncul setelah klik Open Invitation) -->
-    <section id="mainPage" class="main-page hidden">
+    <main id="mainContent" class="main-page hidden" role="main">
         <!-- Section 1: Hero dengan Background Foto -->
         <div class="hero-section">
             <div class="hero-content">
@@ -47,14 +172,23 @@
             <div class="details-content">
                 <div class="details-row">
                     <div class="details-left">
-                        <h1 class="details-title">Settu Morphosis</h1>
+                        <h1 class="details-title">Sitta Morphoses</h1>
                         <div class="date-time">
                             <p class="date">December 17, 2025</p>
                             <p class="time">at 6.30 PM - 9.30 PM</p>
                         </div>
+                        <button class="save-date-btn" id="saveDateBtn" aria-label="Save event to calendar">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                <line x1="16" y1="2" x2="16" y2="6"></line>
+                                <line x1="8" y1="2" x2="8" y2="6"></line>
+                                <line x1="3" y1="10" x2="21" y2="10"></line>
+                            </svg>
+                            Save the Date
+                        </button>
                     </div>
                     <div class="photo-circle">
-                        <img src="images/foto2.jpg" alt="Sitta" class="circle-img">
+                        <img src="images/foto2.jpg" alt="Sitta Kusuma Birthday Portrait" class="circle-img" loading="lazy">
                     </div>
                 </div>
             </div>
@@ -82,49 +216,127 @@
             </div>
         </div>
 
-        <!-- Section 4: About & QR Code -->
+        <!-- Section 4: Personal Message from Sitta -->
         <div class="about-section">
             <div class="about-content">
+                <p class="personal-greeting">A Personal Note</p>
                 <p class="about-text">
-                    This milestone marks the dawn of a new decade, highlighting how her experiences have skillfully forged her spirit, allowing her to truly blossom into a fiercely independent and powerful individual.
+                    "Thank you for being part of my journey. This milestone marks the dawn of a new decade, celebrating how life's experiences have shaped me into who I am today. Your presence would make this celebration truly special."
                 </p>
-                <h2 class="about-title">Settamorphoses</h2>
+                <p class="signature">- Sitta Kusuma</p>
+                <h2 class="about-title">Morphoses</h2>
                 <p class="about-subtitle">Blossoming into 40th</p>
             </div>
         </div>
 
         <div class="qr-section">
-            <h3 class="qr-title">GUEST</h3>
+            <h3 class="qr-title">YOUR INVITATION</h3>
             <div class="qr-code">
-                <!-- QR Code placeholder - bisa diganti dengan QR code dinamis -->
+                <!-- QR Code will be generated dynamically per guest -->
                 <div class="qr-placeholder"></div>
             </div>
-            <p class="qr-instruction">SCAN HERE</p>
+            <p class="qr-instruction">SCAN AT ENTRANCE</p>
+            
+            <!-- RSVP Confirmation Buttons -->
+            <div class="rsvp-section">
+                <p class="rsvp-question">Will you be joining us?</p>
+                <div class="rsvp-buttons">
+                    <button class="rsvp-btn rsvp-yes" id="rsvpYes" aria-label="Confirm attendance">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="20 6 9 17 4 12"></polyline>
+                        </svg>
+                        Yes, I'll be there
+                    </button>
+                    <button class="rsvp-btn rsvp-no" id="rsvpNo" aria-label="Decline attendance">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="18" y1="6" x2="6" y2="18"></line>
+                            <line x1="6" y1="6" x2="18" y2="18"></line>
+                        </svg>
+                        Can't make it
+                    </button>
+                </div>
+                <p class="rsvp-note">Your response helps us prepare for a perfect celebration</p>
+            </div>
         </div>
 
         <!-- Section 6: Dress Code -->
         <div class="dresscode-section">
-            <h2 class="dresscode-title">THE DRESSSCODE</h2>
+            <h2 class="dresscode-title">THE DRESSCODE</h2>
             <div class="dresscode-container">
                 <div class="dresscode-left">
-                    <img src="images/imagesDrescode.png" alt="Dress Code" class="dresscode-image">
+                    <img src="images/imagesDrescode-nb.png" alt="Dress Code" class="dresscode-image" loading="lazy">
+                    <div class="dresscode-labels">
+                        <p class="dresscode-label">Black Dress</p>
+                        <p class="dresscode-label">Black Suit</p>
+                    </div>
                 </div>
                 <div class="dresscode-right">
                     <div class="dresscode-prize">
                         <div class="prize-icon">
-                            <svg viewBox="0 0 100 120" xmlns="http://www.w3.org/2000/svg">
-                                <!-- Gold bar -->
+                            <svg viewBox="0 0 120 80" xmlns="http://www.w3.org/2000/svg">
                                 <defs>
-                                    <linearGradient id="goldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
-                                        <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
-                                        <stop offset="50%" style="stop-color:#FFA500;stop-opacity:1" />
-                                        <stop offset="100%" style="stop-color:#FF8C00;stop-opacity:1" />
+                                    <!-- Luxury gold gradient with multiple stops -->
+                                    <linearGradient id="luxuryGold" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#ffd700;stop-opacity:1" />
+                                        <stop offset="15%" style="stop-color:#ffed4e;stop-opacity:1" />
+                                        <stop offset="35%" style="stop-color:#c9a961;stop-opacity:1" />
+                                        <stop offset="50%" style="stop-color:#ffd700;stop-opacity:1" />
+                                        <stop offset="65%" style="stop-color:#b8860b;stop-opacity:1" />
+                                        <stop offset="85%" style="stop-color:#ffed4e;stop-opacity:1" />
+                                        <stop offset="100%" style="stop-color:#c9a961;stop-opacity:1" />
+                                    </linearGradient>
+                                    
+                                    <!-- Shadow gradient -->
+                                    <linearGradient id="goldShadow" x1="0%" y1="0%" x2="0%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#000000;stop-opacity:0.3" />
+                                        <stop offset="100%" style="stop-color:#000000;stop-opacity:0" />
+                                    </linearGradient>
+                                    
+                                    <!-- Shine gradient -->
+                                    <linearGradient id="goldShine" x1="0%" y1="0%" x2="100%" y2="0%">
+                                        <stop offset="0%" style="stop-color:#ffffff;stop-opacity:0" />
+                                        <stop offset="50%" style="stop-color:#ffffff;stop-opacity:0.8" />
+                                        <stop offset="100%" style="stop-color:#ffffff;stop-opacity:0" />
                                     </linearGradient>
                                 </defs>
-                                <rect x="20" y="30" width="60" height="45" rx="3" fill="url(#goldGradient)"/>
-                                <rect x="23" y="33" width="54" height="39" rx="2" fill="#FFB627"/>
-                                <!-- Shine effect -->
-                                <rect x="25" y="35" width="20" height="8" rx="1" fill="#FFEB3B" opacity="0.6"/>
+                                
+                                <!-- 3D Gold Bar with perspective -->
+                                <!-- Top face -->
+                                <path d="M 25 20 L 95 20 L 90 10 L 30 10 Z" fill="#ffed4e" opacity="0.9"/>
+                                
+                                <!-- Right face (3D side) -->
+                                <path d="M 95 20 L 95 60 L 90 70 L 90 10 Z" fill="#b8860b" opacity="0.7"/>
+                                
+                                <!-- Main front face -->
+                                <rect x="25" y="20" width="70" height="40" rx="2" fill="url(#luxuryGold)"/>
+                                
+                                <!-- Border outline -->
+                                <rect x="25" y="20" width="70" height="40" rx="2" 
+                                      fill="none" stroke="#c9a961" stroke-width="1.5" opacity="0.8"/>
+                                
+                                <!-- Inner beveled edge -->
+                                <rect x="28" y="23" width="64" height="34" rx="1" 
+                                      fill="none" stroke="#ffed4e" stroke-width="0.8" opacity="0.6"/>
+                                
+                                <!-- Embossed text "999.9" -->
+                                <text x="60" y="38" font-family="Arial, sans-serif" font-size="10" 
+                                      font-weight="bold" fill="#b8860b" text-anchor="middle" opacity="0.4">999.9</text>
+                                
+                                <!-- Embossed text "FINE GOLD" -->
+                                <text x="60" y="50" font-family="Arial, sans-serif" font-size="6" 
+                                      font-weight="600" fill="#b8860b" text-anchor="middle" 
+                                      letter-spacing="1" opacity="0.3">FINE GOLD</text>
+                                
+                                <!-- Top shimmer highlight -->
+                                <rect x="30" y="24" width="50" height="6" rx="1" 
+                                      fill="url(#goldShine)" opacity="0.7"/>
+                                
+                                <!-- Side shimmer -->
+                                <rect x="30" y="32" width="25" height="3" rx="0.5" 
+                                      fill="#ffffff" opacity="0.4"/>
+                                
+                                <!-- Bottom shadow -->
+                                <ellipse cx="60" cy="68" rx="35" ry="4" fill="url(#goldShadow)"/>
                             </svg>
                         </div>
                         <p class="prize-label">DRESSCODE<br>DOORPRIZE</p>
@@ -142,74 +354,66 @@
         <div class="suggestions-section">
             <h2 class="suggestions-title">WE ARE SUGGEST TO</h2>
             <div class="suggestions-grid">
+                <!-- Transfer Option -->
                 <div class="suggestion-item">
                     <div class="suggestion-status allowed">✓</div>
                     <div class="suggestion-icon-box">
-                        <svg class="suggestion-svg" viewBox="0 0 120 100" xmlns="http://www.w3.org/2000/svg">
-                            <!-- Phone/Chat interface -->
-                            <rect x="10" y="10" width="100" height="80" rx="5" fill="#E8F5E9"/>
-                            <rect x="15" y="15" width="90" height="8" rx="3" fill="#4CAF50"/>
-                            <!-- Chat bubbles -->
-                            <rect x="20" y="28" width="60" height="10" rx="5" fill="#DCF8C6"/>
-                            <rect x="20" y="42" width="50" height="10" rx="5" fill="#DCF8C6"/>
-                            <rect x="40" y="56" width="60" height="10" rx="5" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
-                            <rect x="50" y="70" width="50" height="10" rx="5" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+                        <svg class="suggestion-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect>
+                            <line x1="1" y1="10" x2="23" y2="10"></line>
+                            <path d="M8 14h8"></path>
+                            <path d="M12 14v4"></path>
                         </svg>
                     </div>
                     <p class="suggestion-label">Transfer</p>
                 </div>
+                
+                <!-- Money Bouquet Option -->
                 <div class="suggestion-item">
                     <div class="suggestion-status allowed">✓</div>
                     <div class="suggestion-icon-box">
-                        <svg class="suggestion-svg" viewBox="0 0 100 120" xmlns="http://www.w3.org/2000/svg">
-                            <!-- Money bouquet flowers -->
-                            <circle cx="50" cy="35" r="18" fill="#E91E63"/>
-                            <circle cx="30" cy="45" r="15" fill="#F06292"/>
-                            <circle cx="70" cy="45" r="15" fill="#F06292"/>
-                            <circle cx="40" cy="30" r="12" fill="#EC407A"/>
-                            <circle cx="60" cy="30" r="12" fill="#EC407A"/>
-                            <!-- Stem -->
-                            <rect x="47" y="60" width="6" height="40" fill="#4CAF50"/>
-                            <path d="M 50 60 L 35 70" stroke="#4CAF50" stroke-width="3" fill="none"/>
-                            <path d="M 50 60 L 65 70" stroke="#4CAF50" stroke-width="3" fill="none"/>
+                        <svg class="suggestion-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="8" r="3"></circle>
+                            <circle cx="8" cy="11" r="2.5"></circle>
+                            <circle cx="16" cy="11" r="2.5"></circle>
+                            <circle cx="10" cy="5" r="2"></circle>
+                            <circle cx="14" cy="5" r="2"></circle>
+                            <path d="M12 14v8"></path>
+                            <path d="M12 14l-3 2"></path>
+                            <path d="M12 14l3 2"></path>
+                            <line x1="9" y1="22" x2="15" y2="22"></line>
                         </svg>
                     </div>
                     <p class="suggestion-label">Money Bouquet</p>
                 </div>
+                
+                <!-- Gift Option -->
                 <div class="suggestion-item">
                     <div class="suggestion-status allowed">✓</div>
                     <div class="suggestion-icon-box">
-                        <svg class="suggestion-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                            <!-- Gift box -->
-                            <rect x="20" y="40" width="60" height="50" fill="#D32F2F"/>
-                            <rect x="20" y="40" width="60" height="10" fill="#B71C1C"/>
-                            <!-- Ribbon vertical -->
-                            <rect x="47" y="25" width="6" height="65" fill="#FFD700"/>
-                            <!-- Ribbon horizontal -->
-                            <rect x="15" y="47" width="70" height="6" fill="#FFD700"/>
-                            <!-- Bow -->
-                            <ellipse cx="35" cy="28" rx="12" ry="8" fill="#FFD700"/>
-                            <ellipse cx="65" cy="28" rx="12" ry="8" fill="#FFD700"/>
-                            <circle cx="50" cy="28" r="6" fill="#FFC107"/>
+                        <svg class="suggestion-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="20 12 20 22 4 22 4 12"></polyline>
+                            <rect x="2" y="7" width="20" height="5"></rect>
+                            <line x1="12" y1="22" x2="12" y2="7"></line>
+                            <path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"></path>
+                            <path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"></path>
                         </svg>
                     </div>
                     <p class="suggestion-label">Gift</p>
                 </div>
+                
+                <!-- Standing Flower - Not Allowed -->
                 <div class="suggestion-item">
                     <div class="suggestion-status not-allowed">✕</div>
                     <div class="suggestion-icon-box">
-                        <svg class="suggestion-svg" viewBox="0 0 100 120" xmlns="http://www.w3.org/2000/svg">
-                            <!-- Standing flower arrangement -->
-                            <rect x="35" y="85" width="30" height="30" fill="#8D6E63"/>
-                            <!-- Flowers -->
-                            <circle cx="50" cy="40" r="20" fill="#F8BBD0"/>
-                            <circle cx="30" cy="50" r="16" fill="#F48FB1"/>
-                            <circle cx="70" cy="50" r="16" fill="#F48FB1"/>
-                            <circle cx="40" cy="30" r="14" fill="#F06292"/>
-                            <circle cx="60" cy="30" r="14" fill="#F06292"/>
-                            <circle cx="50" cy="20" r="12" fill="#EC407A"/>
-                            <!-- Stand -->
-                            <rect x="42" y="65" width="16" height="20" fill="#795548"/>
+                        <svg class="suggestion-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="6" r="4"></circle>
+                            <circle cx="8" cy="9" r="3"></circle>
+                            <circle cx="16" cy="9" r="3"></circle>
+                            <circle cx="10" cy="4" r="2.5"></circle>
+                            <circle cx="14" cy="4" r="2.5"></circle>
+                            <path d="M12 12v10"></path>
+                            <ellipse cx="12" cy="22" rx="6" ry="2"></ellipse>
                         </svg>
                     </div>
                     <p class="suggestion-label">Standing Flower</p>
@@ -221,15 +425,13 @@
         <div class="performance-section">
             <div class="performance-overlay"></div>
             <div class="performance-content">
-                <!-- <h2 class="performance-title">SettaMorphosis</h2>
-                <p class="performance-subtitle">Blossoming into 40th</p> -->
                 
                 <h3 class="special-header">Special Performance by</h3>
                 <div class="kahitna-photo">
-                    <img src="images/Special Performance by/fotokahitna.png" alt="Kahitna Band">
+                    <img src="images/Special Performance by/fotokahitna.png" alt="Kahitna Band - Special Performance" loading="lazy">
                 </div>
                 <div class="kahitna-logo">
-                    <img src="images/Special Performance by/fontkahitna.png" alt="Kahitna Logo">
+                    <img src="images/Special Performance by/fontkahitna.png" alt="Kahitna Band Logo" loading="lazy">
                 </div>
                 
                 <h3 class="host-by-header">Host by</h3>
@@ -268,7 +470,7 @@
             <div class="gallery-grid">
                 <!-- Row 1: Large image with quote -->
                 <div class="gallery-item gallery-large">
-                    <img src="images/social mivement/Masjid Alfarisqi.jpg" alt="Gallery 1">
+                    <img src="images/social mivement/Masjid Alfarisqi.jpg" alt="Gallery 1" loading="lazy">
                     <div class="gallery-quote">
                         <p>"Sebaik-baiknya hidup adalah yang bermanfaat untuk mensejahterakan banyak orang"</p>
                         <span>- DR.Sitta Kusuma<br>SE.A.k.MM</span>
@@ -277,25 +479,25 @@
 
                 <!-- Row 2: Two medium images -->
                 <div class="gallery-item gallery-medium">
-                    <img src="images/social mivement/Rumah Tahfidz 3.jpg" alt="Gallery 2">
+                    <img src="images/social mivement/Rumah Tahfidz 3.jpg" alt="Gallery 2" loading="lazy">
                     <div class="gallery-caption">Rumah Tahfidz Al Quran</div>
                 </div>
                 <div class="gallery-item gallery-medium">
-                    <img src="images/social mivement/3500 jumat berkah 2.jpg" alt="Gallery 3">
+                    <img src="images/social mivement/3500 jumat berkah 2.jpg" alt="Gallery 3" loading="lazy">
                     <div class="gallery-caption">Bantuan 3500 Pax Jumat Berkah</div>
                 </div>
 
                 <!-- Row 3: Three images (1 medium + 2 small) -->
                 <div class="gallery-item gallery-medium">
-                    <img src="images/social mivement/Rumah Tahfidz 2.jpg" alt="Gallery 4">
+                    <img src="images/social mivement/Rumah Tahfidz 2.jpg" alt="Gallery 4" loading="lazy">
                     <div class="gallery-caption">Rumah Tahfidz Al Quran</div>
                 </div>
                 <div class="gallery-item gallery-small">
-                    <img src="images/social mivement/Masjid Alfarisqi Bandar Jaya.jpg" alt="Gallery 5">
+                    <img src="images/social mivement/Masjid Alfarisqi Bandar Jaya.jpg" alt="Gallery 5" loading="lazy">
                     <div class="gallery-caption">Masjid Alfarisqi</div>
                 </div>
                 <div class="gallery-item gallery-small">
-                    <img src="images/social mivement/3500 jumat berkah 1.jpg" alt="Gallery 6">
+                    <img src="images/social mivement/3500 jumat berkah 1.jpg" alt="Gallery 6" loading="lazy">
                     <div class="gallery-caption">Bantuan 3500 Pax Jumat Berkah</div>
                 </div>
             </div>
@@ -314,37 +516,37 @@
             <div class="gallery-grid-extended">
                 <!-- Row 1: 2 medium images -->
                 <div class="gallery-item-ext gallery-ext-medium">
-                    <img src="images/social mivement/Anak Asuh 4.jpg" alt="Program Anak Asuh 1">
+                    <img src="images/social mivement/Anak Asuh 4.jpg" alt="Program Anak Asuh 1" loading="lazy">
                     <div class="gallery-caption">Program Anak Asuh</div>
                 </div>
                 <div class="gallery-item-ext gallery-ext-medium">
-                    <img src="images/social mivement/Anak Asuh 1.jpg" alt="Program Anak Asuh 2">
+                    <img src="images/social mivement/Anak Asuh 1.jpg" alt="Program Anak Asuh 2" loading="lazy">
                     <div class="gallery-caption">Program Anak Asuh</div>
                 </div>
 
                 <!-- Row 2: 1 medium + 1 small -->
                 <div class="gallery-item-ext gallery-ext-medium">
-                    <img src="images/social mivement/MoU UMKM disable.jpg" alt="Program Anak Asuh 3">
+                    <img src="images/social mivement/MoU UMKM disable.jpg" alt="Program Anak Asuh 3" loading="lazy">
                     <div class="gallery-caption">Program Anak Asuh</div>
                 </div>
                 <div class="gallery-item-ext gallery-ext-small">
-                    <img src="images/social mivement/Anak Asuh 6.jpg" alt="SKU Potensi">
+                    <img src="images/social mivement/Anak Asuh 6.jpg" alt="SKU Potensi" loading="lazy">
                     <div class="gallery-caption">SKU Pembekalan UMKM Batulicin</div>
                 </div>
 
                 <!-- Row 3: 1 large image -->
                 <div class="gallery-item-ext gallery-ext-large">
-                    <img src="images/social mivement/Anak Asuh 5.jpg" alt="Program Anak Asuh 4">
+                    <img src="images/social mivement/Anak Asuh 5.jpg" alt="Program Anak Asuh 4" loading="lazy">
                     <div class="gallery-caption">Program Anak Asuh</div>
                 </div>
 
                 <!-- Row 4: 2 small images -->
                 <div class="gallery-item-ext gallery-ext-small">
-                    <img src="images/social mivement/Pesantren.jpg" alt="Program Anak Asuh 5">
+                    <img src="images/social mivement/Pesantren.jpg" alt="Program Anak Asuh 5" loading="lazy">
                     <div class="gallery-caption">Program Anak Asuh</div>
                 </div>
                 <div class="gallery-item-ext gallery-ext-small">
-                    <img src="https://via.placeholder.com/200x200/8BC34A/ffffff?text=Pembangunan+Masjid" alt="Pembangunan Masjid">
+                    <img src="images/social mivement/Pesantren.jpg" alt="Pembangunan Masjid" loading="lazy">
                     <div class="gallery-caption">Bantu Pembangunan Masjid</div>
                 </div>
             </div>
@@ -363,41 +565,41 @@
             <div class="gallery-grid-third">
                 <!-- Row 1: 2 images -->
                 <div class="gallery-item-third">
-                    <img src="https://via.placeholder.com/250x220/FF5722/ffffff?text=Pembinaan+Membatik+1" alt="Pembinaan Membatik 1">
+                    <img src="images/social mivement/Kadin Stunting.jpg" alt="Pembinaan Membatik 1" loading="lazy">
                     <div class="gallery-caption">Pembinaan Membatik untuk Masyarakat Adiwarna</div>
                 </div>
                 <div class="gallery-item-third">
-                    <img src="https://via.placeholder.com/250x220/00BCD4/ffffff?text=Pembinaan+SKSU+UMKM" alt="Pembinaan SKSU UMKM">
+                    <img src="images/social mivement/1000 UMKM 2.jpg" alt="Pembinaan SKSU UMKM" loading="lazy">
                     <div class="gallery-caption">Pembinaan SKSU UMKM</div>
                 </div>
 
                 <!-- Row 2: 2 images -->
                 <div class="gallery-item-third">
-                    <img src="https://via.placeholder.com/250x220/4CAF50/ffffff?text=Sertifikat+SKSU+UMKM" alt="Sertifikat SKSU UMKM">
+                    <img src="images/social mivement/1000 UMKM 1.jpg" alt="Sertifikat SKSU UMKM" loading="lazy">
                     <div class="gallery-caption">Sertifikat Peserta SKSU UMKM</div>
                 </div>
                 <div class="gallery-item-third">
-                    <img src="https://via.placeholder.com/250x220/9C27B0/ffffff?text=Workshop+Koperasi" alt="Workshop Koperasi">
+                    <img src="images/social mivement/6123085375422008244.jpg" alt="Workshop Koperasi" loading="lazy">
                     <div class="gallery-caption">Workshop Pengelolaan Koperasi</div>
                 </div>
 
                 <!-- Row 3: 2 images -->
                 <div class="gallery-item-third">
-                    <img src="https://via.placeholder.com/250x220/FF9800/ffffff?text=Pembinaan+SKSU+UMKM+2" alt="Pembinaan SKSU UMKM 2">
+                    <img src="images/social mivement/1000 UMKM 4.jpg" alt="Pembinaan SKSU UMKM 2" loading="lazy">
                     <div class="gallery-caption">Pembinaan SKSU UMKM</div>
                 </div>
                 <div class="gallery-item-third">
-                    <img src="https://via.placeholder.com/250x220/E91E63/ffffff?text=Pembinaan+SKSU+UMKM+3" alt="Pembinaan SKSU UMKM 3">
+                    <img src="images/social mivement/6123085375422008245.jpg" alt="Pembinaan SKSU UMKM 3" loading="lazy">
                     <div class="gallery-caption">Pembinaan SKSU UMKM</div>
                 </div>
 
                 <!-- Row 4: 2 images -->
                 <div class="gallery-item-third">
-                    <img src="https://via.placeholder.com/250x220/3F51B5/ffffff?text=Pembukaan+UMKM" alt="Pembukaan UMKM">
+                    <img src="images/social mivement/6123085375422008246.jpg" alt="Pembukaan UMKM" loading="lazy">
                     <div class="gallery-caption">Pembukaan Pusat UMKM</div>
                 </div>
                 <div class="gallery-item-third">
-                    <img src="https://via.placeholder.com/250x220/795548/ffffff?text=Pembukaan+Pusat+UMKM" alt="Pembukaan Pusat UMKM">
+                    <img src="images/social mivement/6123085375422008247.jpg" alt="Pembukaan Pusat UMKM" loading="lazy">
                     <div class="gallery-caption">Pembukaan Pusat UMKM</div>
                 </div>
             </div>
@@ -407,12 +609,13 @@
         <div class="final-section">
             <div class="final-overlay"></div>
             <div class="final-content">
-                <p class="final-greeting">SEE YOU ON</p>
-                <h1 class="final-title">Sitta Morphosis</h1>
+                <p class="final-greeting">SEE YOU ON DECEMBER 17, 2025</p>
+                <h1 class="final-title">Sitta Morphoses</h1>
                 <p class="final-subtitle">Blossoming into 40th</p>
+                <p class="final-message">Looking forward to celebrating with you</p>
             </div>
         </div>
-    </section>
+    </main>
     </div>
 
     <script src="script.js"></script>

@@ -1,0 +1,6 @@
+Placeholder audio file - Replace this with Kahitna "Cantik" MP3
+
+This is a placeholder file. 
+Please download Kahitna "Cantik" MP3 and rename it to "background.mp3"
+
+See DOWNLOAD_GUIDE.txt for instructions.
