@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sitta Morphosis - Blossoming into 40th</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Mobile Wrapper untuk Center di Desktop -->
+    <div class="mobile-wrapper">
+        <!-- Cover Page -->
+        <section id="coverPage" class="cover-page">
+        <div class="cover-overlay"></div>
+        <div class="cover-content">
+            <p class="invited-text">YOU ARE INVITED TO</p>
+            
+            <div class="event-info">
+                <h1 class="event-name">Sitta Morphosis</h1>
+                <p class="event-subtitle">Blossoming into 40th</p>
+            </div>
+            
+            <div class="guest-info">
+                <p class="dear-text">Dear Sir/Madam,</p>
+                <h2 class="guest-name" id="guestName">Mr. Prabowo</h2>
+            </div>
+            
+            <button class="open-btn" id="openInvitationBtn">Open Invitation</button>
+        </div>
+    </section>
+
+    <!-- Main Invitation Page (akan muncul setelah klik Open Invitation) -->
+    <section id="mainPage" class="main-page hidden">
+        <!-- Section 1: Hero dengan Background Foto -->
+        <div class="hero-section">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h2>Sitta Kusuma</h2>
+                    <p>Birthday Celebration</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 2: Event Details -->
+        <div class="details-section">
+            <div class="details-content">
+                <div class="details-row">
+                    <div class="details-left">
+                        <h1 class="details-title">Settu Morphosis</h1>
+                        <div class="date-time">
+                            <p class="date">December 17, 2025</p>
+                            <p class="time">at 6.30 PM - 9.30 PM</p>
+                        </div>
+                    </div>
+                    <div class="photo-circle">
+                        <img src="images/foto2.jpg" alt="Sitta" class="circle-img">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 3: Venue & Map -->
+        <div class="venue-section">
+            <h3 class="venue-title">Bali Room Hotel Indonesia Kempinski</h3>
+            <p class="venue-address">Jl. M.H. Thamrin No.1, Menteng, Kec. Menteng, Kota Jakarta Pusat, DKI Jakarta 10310</p>
+            
+            <div class="map-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.666666666667!2d106.82305!3d-6.195!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f42bdb7c5c89%3A0x8c5e5b5e5b5e5b5e!2sHotel%20Indonesia%20Kempinski%20Jakarta!5e0!3m2!1sen!2sid!4v1234567890"
+                    width="100%" 
+                    height="300" 
+                    style="border:0; border-radius: 10px;" 
+                    allowfullscreen="" 
+                    loading="lazy">
+                </iframe>
+            </div>
+
+            <div class="bali-room-info">
+                <p class="room-name">Bali Room</p>
+                <p class="room-desc">Elegant ballroom with classic Indonesian architecture</p>
+            </div>
+        </div>
+
+        <!-- Section 4: About & QR Code -->
+        <div class="about-section">
+            <div class="about-content">
+                <p class="about-text">
+                    This milestone marks the dawn of a new decade, highlighting how her experiences have skillfully forged her spirit, allowing her to truly blossom into a fiercely independent and powerful individual.
+                </p>
+                <h2 class="about-title">Settamorphoses</h2>
+                <p class="about-subtitle">Blossoming into 40th</p>
+            </div>
+        </div>
+
+        <div class="qr-section">
+            <h3 class="qr-title">GUEST</h3>
+            <div class="qr-code">
+                <!-- QR Code placeholder - bisa diganti dengan QR code dinamis -->
+                <div class="qr-placeholder"></div>
+            </div>
+            <p class="qr-instruction">SCAN HERE</p>
+        </div>
+
+        <!-- Section 6: Dress Code -->
+        <div class="dresscode-section">
+            <h2 class="dresscode-title">THE DRESSSCODE</h2>
+            <div class="dresscode-container">
+                <div class="dresscode-left">
+                    <img src="images/imagesDrescode.png" alt="Dress Code" class="dresscode-image">
+                </div>
+                <div class="dresscode-right">
+                    <div class="dresscode-prize">
+                        <div class="prize-icon">
+                            <svg viewBox="0 0 100 120" xmlns="http://www.w3.org/2000/svg">
+                                <!-- Gold bar -->
+                                <defs>
+                                    <linearGradient id="goldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+                                        <stop offset="50%" style="stop-color:#FFA500;stop-opacity:1" />
+                                        <stop offset="100%" style="stop-color:#FF8C00;stop-opacity:1" />
+                                    </linearGradient>
+                                </defs>
+                                <rect x="20" y="30" width="60" height="45" rx="3" fill="url(#goldGradient)"/>
+                                <rect x="23" y="33" width="54" height="39" rx="2" fill="#FFB627"/>
+                                <!-- Shine effect -->
+                                <rect x="25" y="35" width="20" height="8" rx="1" fill="#FFEB3B" opacity="0.6"/>
+                            </svg>
+                        </div>
+                        <p class="prize-label">DRESSCODE<br>DOORPRIZE</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 7: Hero Photo 2 -->
+        <div class="hero-photo-section">
+            <div class="hero-photo-overlay"></div>
+        </div>
+
+        <!-- Section 8: Suggestions -->
+        <div class="suggestions-section">
+            <h2 class="suggestions-title">WE ARE SUGGEST TO</h2>
+            <div class="suggestions-grid">
+                <div class="suggestion-item">
+                    <div class="suggestion-status allowed">✓</div>
+                    <div class="suggestion-icon-box">
+                        <svg class="suggestion-svg" viewBox="0 0 120 100" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Phone/Chat interface -->
+                            <rect x="10" y="10" width="100" height="80" rx="5" fill="#E8F5E9"/>
+                            <rect x="15" y="15" width="90" height="8" rx="3" fill="#4CAF50"/>
+                            <!-- Chat bubbles -->
+                            <rect x="20" y="28" width="60" height="10" rx="5" fill="#DCF8C6"/>
+                            <rect x="20" y="42" width="50" height="10" rx="5" fill="#DCF8C6"/>
+                            <rect x="40" y="56" width="60" height="10" rx="5" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+                            <rect x="50" y="70" width="50" height="10" rx="5" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+                        </svg>
+                    </div>
+                    <p class="suggestion-label">Transfer</p>
+                </div>
+                <div class="suggestion-item">
+                    <div class="suggestion-status allowed">✓</div>
+                    <div class="suggestion-icon-box">
+                        <svg class="suggestion-svg" viewBox="0 0 100 120" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Money bouquet flowers -->
+                            <circle cx="50" cy="35" r="18" fill="#E91E63"/>
+                            <circle cx="30" cy="45" r="15" fill="#F06292"/>
+                            <circle cx="70" cy="45" r="15" fill="#F06292"/>
+                            <circle cx="40" cy="30" r="12" fill="#EC407A"/>
+                            <circle cx="60" cy="30" r="12" fill="#EC407A"/>
+                            <!-- Stem -->
+                            <rect x="47" y="60" width="6" height="40" fill="#4CAF50"/>
+                            <path d="M 50 60 L 35 70" stroke="#4CAF50" stroke-width="3" fill="none"/>
+                            <path d="M 50 60 L 65 70" stroke="#4CAF50" stroke-width="3" fill="none"/>
+                        </svg>
+                    </div>
+                    <p class="suggestion-label">Money Bouquet</p>
+                </div>
+                <div class="suggestion-item">
+                    <div class="suggestion-status allowed">✓</div>
+                    <div class="suggestion-icon-box">
+                        <svg class="suggestion-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Gift box -->
+                            <rect x="20" y="40" width="60" height="50" fill="#D32F2F"/>
+                            <rect x="20" y="40" width="60" height="10" fill="#B71C1C"/>
+                            <!-- Ribbon vertical -->
+                            <rect x="47" y="25" width="6" height="65" fill="#FFD700"/>
+                            <!-- Ribbon horizontal -->
+                            <rect x="15" y="47" width="70" height="6" fill="#FFD700"/>
+                            <!-- Bow -->
+                            <ellipse cx="35" cy="28" rx="12" ry="8" fill="#FFD700"/>
+                            <ellipse cx="65" cy="28" rx="12" ry="8" fill="#FFD700"/>
+                            <circle cx="50" cy="28" r="6" fill="#FFC107"/>
+                        </svg>
+                    </div>
+                    <p class="suggestion-label">Gift</p>
+                </div>
+                <div class="suggestion-item">
+                    <div class="suggestion-status not-allowed">✕</div>
+                    <div class="suggestion-icon-box">
+                        <svg class="suggestion-svg" viewBox="0 0 100 120" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Standing flower arrangement -->
+                            <rect x="35" y="85" width="30" height="30" fill="#8D6E63"/>
+                            <!-- Flowers -->
+                            <circle cx="50" cy="40" r="20" fill="#F8BBD0"/>
+                            <circle cx="30" cy="50" r="16" fill="#F48FB1"/>
+                            <circle cx="70" cy="50" r="16" fill="#F48FB1"/>
+                            <circle cx="40" cy="30" r="14" fill="#F06292"/>
+                            <circle cx="60" cy="30" r="14" fill="#F06292"/>
+                            <circle cx="50" cy="20" r="12" fill="#EC407A"/>
+                            <!-- Stand -->
+                            <rect x="42" y="65" width="16" height="20" fill="#795548"/>
+                        </svg>
+                    </div>
+                    <p class="suggestion-label">Standing Flower</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 9: Special Performance & Host -->
+        <div class="performance-section">
+            <div class="performance-overlay"></div>
+            <div class="performance-content">
+                <!-- <h2 class="performance-title">SettaMorphosis</h2>
+                <p class="performance-subtitle">Blossoming into 40th</p> -->
+                
+                <h3 class="special-header">Special Performance by</h3>
+                <div class="kahitna-photo">
+                    <img src="images/Special Performance by/fotokahitna.png" alt="Kahitna Band">
+                </div>
+                <div class="kahitna-logo">
+                    <img src="images/Special Performance by/fontkahitna.png" alt="Kahitna Logo">
+                </div>
+                
+                <h3 class="host-by-header">Host by</h3>
+                <div class="host-grid">
+                    <div class="host-item">
+                        <img src="images/Special Performance by/DJAgung.png" alt="DJ Agung" class="host-dj">
+                        <p class="host-name">DJ AGUNG</p>
+                    </div>
+                    <div class="host-item">
+                        <img src="images/Special Performance by/LNR Band.png" alt="LNR Band" class="host-band">
+                        <p class="host-name">LNR BAND</p>
+                    </div>
+                    <div class="host-item">
+                        <img src="images/Special Performance by/Olivia tan.png" alt="Olivia Tan" class="host-olivia">
+                        <p class="host-name">OLIVIA TAN</p>
+                    </div>
+                    <div class="host-item">
+                        <img src="images/Special Performance by/Fany Efrita.png" alt="Fany Efrita" class="host-fany">
+                        <p class="host-name">FANY EFRITA</p>
+                        <p class="host-subtitle">Founder & Director of<br>Supermodels Indonesia</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
